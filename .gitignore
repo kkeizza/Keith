@@ -1,0 +1,11 @@
+.env
+.env.*
+set.env
+!.env.example
+node_modules/
+session/
+tmp/
+logs/
+*.db
+jids.json
+*.bak-*
